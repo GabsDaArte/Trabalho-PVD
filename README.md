@@ -1,7 +1,7 @@
 # Dashboard - Risco de crédito (Grupo 12)
 Integrantes:
 
-|| Gabriel Somensi Duarte - 824391
+Gabriel Somensi Duarte - 824391
 || Griselda Karen Silerico Justo - 820744
 || Pedro dos Santos Sakai - 824387
 
